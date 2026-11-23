@@ -1,0 +1,6 @@
+[user]
+	name = mb4dev
+	email = bagmatdev@gmail.com
+[url git@github.com:"]
+	insteadOf = gh:
+	insteadOf = https://github.com/
