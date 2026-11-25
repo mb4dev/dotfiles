@@ -24,6 +24,6 @@ if [ -d ~/.bashrc.d ]; then
 fi
 unset rc
 
-if [[ $- == *i* && $SHLVL -eq 1 ]] && command -v fish > /dev/null; then
+if [[ $- == *i* && $(ps --no-header --pid=$PPID --format=comm) != "fish" ]] && command -v fish > /dev/null; then
   exec fish
 fi
