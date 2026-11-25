@@ -262,7 +262,7 @@ recent-windows {
     }
 }
 
-spawn-at-startup = "noctalia"
+spawn-at-startup "noctalia"
 // Include dms files
 include optional=true "dms/colors.kdl"
 include optional=true "dms/layout.kdl"
