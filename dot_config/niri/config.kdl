@@ -45,6 +45,7 @@ input {
         // middle-emulation
     }
 
+
     // Uncomment this to make the mouse warp to the center of newly focused windows.
     // warp-mouse-to-focus
 
@@ -272,5 +273,7 @@ include optional=true "dms/cursor.kdl"
 include optional=true "dms/input.kdl"
 include "noctalia.kdl"
 
-include optional=true "conf/binds.kdl"
-include optional=true "conf/alttab.kdl"
+include "conf/binds.kdl"
+include "conf/alttab.kdl"
+include "conf/layout.kdl"
+include "conf/input.kdl"
