@@ -1,0 +1,32 @@
+binds {
+	Mod+Space hotkey-overlay-title="Launcher" { spawn-sh "noctalia msg panel-toggle launcher"; }	
+	Mod+S hotkey-overlay-title="Pannello di controllo" { spawn-sh "noctalia msg panel-toggle control-center"; }
+	Mod+I hotkey-overlay-title="Impostazioni" { spawn-sh "noctalia msg settings-toggle"; }
+	Mod+Y hotkey-overlay-title="Browse Wallpapers" { spawn-sh "noctalia msg panel-toggle wallpaper"; }
+	Mod+F11 hotkey-overlay-title="Blocca schermo" { spawn-sh "noctalia msg session lock"; }
+
+// ==  Audio ==
+	XF86AudioRaiseVolume allow-when-locked=true { spawn-sh "noctalia msg volume-up"; } 
+	XF86AudioLowerVolume allow-when-locked=true { spawn-sh "noctalia msg volume-down"; }
+	XF86AudioMute allow-when-locked=true { spawn-sh "noctalia msg volume-mute"; } 
+	XF86AudioMicMute allow-when-locked=true { spawn-sh "noctalia msg mic-mute"; }
+
+// == Controlli Media ==
+	//XF86AudioPause allow-when-locked=true { spawn-sh "noctalia msg media toggle";}
+	XF86AudioPlay  allow-when-locked=true { spawn-sh "noctalia msg media play"; }
+	XF86AudioStop allow-when-locked=true { spawn-sh "noctalia msg media pause"; }
+	XF86AudioNext  allow-when-locked=true { spawn-sh "noctalia msg media next"; }
+	XF86AudioPrev  allow-when-locked=true { spawn-sh "noctalia msg media previous"; }
+
+// == Luminosità ==
+	XF86MonBrightnessUp   allow-when-locked=true { spawn-sh "noctalia msg brightness-up"; }
+	XF86MonBrightnessDown allow-when-locked=true { spawn-sh "noctalia msg brightness-down"; }
+
+// == Screenshot ==
+	Print { screenshot; }
+	Ctrl+Print { screenshot-screen; }
+	Alt+Print { screenshot-window; }
+
+
+
+}
