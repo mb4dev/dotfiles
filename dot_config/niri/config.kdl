@@ -114,7 +114,7 @@ layout {
     // `draw-border-with-background`.
     border {
         off
-        width 4
+        width 8
         active-color   "#707070"      // Neutral gray
         inactive-color "#d0d0d0"      // Light gray
         urgent-color   "#cc4444"      // Softer red
