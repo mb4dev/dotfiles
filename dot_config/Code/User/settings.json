@@ -14,5 +14,6 @@
   "latex-workshop.latex.autoClean.run": "onBuilt",
   "editor.fontSize": 16,
   "editor.wordWrap": "on",
-  "extensions.verifySignature": false
+  "extensions.verifySignature": false,
+  "dev.containers.dockerPath": "podman"
 }
