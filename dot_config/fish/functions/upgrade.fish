@@ -1,7 +1,7 @@
 function upgrade --description "Aggiorna da GHCR oppure compila in locale con --build"
     set -l do_build 0 
     if contains -- --build $argv
-        set d_build 1
+        set do_build 1
     end
 
     if test $do_build -eq 1
