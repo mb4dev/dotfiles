@@ -119,14 +119,8 @@ layout {
         inactive-color "#d0d0d0"      // Light gray
         urgent-color   "#cc4444"      // Softer red
     }
-    shadow {
-        softness 60
-        spread 6
-        offset x=0 y=14
-	color "#000000b5"
-	inactive-color "#00000045"
-	draw-behind-window true
-    }
+
+	
     struts {
     }
 }
