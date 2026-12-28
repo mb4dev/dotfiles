@@ -120,10 +120,12 @@ layout {
         urgent-color   "#cc4444"      // Softer red
     }
     shadow {
-        softness 30
-        spread 5
-        offset x=0 y=5
-        color "#0007"
+        softness 60
+        spread 6
+        offset x=0 y=14
+	color "#000000b5"
+	inactive-color "#00000045"
+	draw-behind-window true
     }
     struts {
     }
