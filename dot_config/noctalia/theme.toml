@@ -6,4 +6,4 @@ enable_builtin_templates = true
 builtin_ids = ["niri", "kitty", "gtk3", "gtk4", "qt"]
 
 enable_community_templates = true
-community_ids = ["pywalfox", "neovim"]
+community_ids = ["pywalfox", "neovim", "vscode", "opencode"]
