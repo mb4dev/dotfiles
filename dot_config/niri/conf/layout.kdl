@@ -1,7 +1,7 @@
 layout {
-    gaps 20
+    gaps 22
     border {
-        width 2
+        width 3
     }
 
     focus-ring {
@@ -21,12 +21,12 @@ layout {
         proportion 0.5
     }
 
-    center-focused-column "on-overflow"
+    center-focused-column "never"
     always-center-single-column
 }
 
 window-rule {
-    geometry-corner-radius 16
+    geometry-corner-radius 14
     clip-to-geometry true
     tiled-state true
     draw-border-with-background false
